@@ -1,0 +1,3 @@
+This is a desktop application for Finnish dictionary, which is a user-friendly dictionary that supports language pairs such as Finnish and English, Finnish and Chinese, and Finnish and Japanese. The application can be accessed via short cuts when is loaded on the background on your computer, provides a convenient way to look up words, phrases, and sentences in Finnish and their translations in English, Chinese, and Japanese.
+
+## Features
